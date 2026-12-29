@@ -2,7 +2,7 @@ export const personal = {
   name: "Ashok Tippaluri",
   title: "Site Reliability Engineer 2 | DevOps Specialist",
   tagline: "SRE",
-  location: "Bangalore, India",
+  location: "Hyderabad, India",
   email: "ashokchandrareddy5@gmail.com",
   phone: "+91 9640332686",
   linkedin: "https://linkedin.com/in/ashoktippaluri",
@@ -12,7 +12,7 @@ export const personal = {
   summary:
     "SRE running production infrastructure for high-traffic media platforms. I operate Elasticsearch clusters, multi-region AWS environments, and Cloudflare edge — and I care about fast, boring deployments and clean decommissions.",
   about: [
-    "I'm currently a Site Reliability Engineer at Dotdash Meredith, where I work on Elasticsearch operations (upgrades, blue/green migrations), multi-account AWS infrastructure (region decommissions, RDS, IAM), Cloudflare edge traffic, and AI platform tooling like LiteLLM gateways and Langfuse observability stacks.",
+    "I'm currently a Site Reliability Engineer at People Inc. (formerly Dotdash Meredith), where I work on Elasticsearch operations (upgrades, blue/green migrations), multi-account AWS infrastructure (region decommissions, RDS, IAM), Cloudflare edge traffic, and AI platform tooling like LiteLLM gateways and Langfuse observability stacks.",
     "I started as a NOC Analyst at Tanla monitoring telecom-scale infrastructure — where I learned that good alerts and honest postmortems matter more than heroics. I hold a B.Tech from a JNTUH-affiliated engineering college in Hyderabad.",
   ],
 };
@@ -152,12 +152,13 @@ export const skills = [
 
 export const experiences = [
   {
-    company: "Dotdash Meredith",
+    company: "People Inc. (formerly Dotdash Meredith)",
     role: "Site Reliability Engineer 2",
     location: "Bangalore, India",
     period: "July 2022 - Present",
-    logo: "/assets/img/Dotdash-Meredith-Logo-Color.png-3-8-22-2.webp",
-    website: "https://www.dotdashmeredith.com/",
+    logo: "",
+    initials: "PI",
+    website: "https://www.people.inc/",
     highlights: [
       "Operate and scale production Elasticsearch clusters — provisioning, 8.x to 9.x upgrades, blue/green migrations, and ECK operator management via Helm.",
       "Manage multi-account, multi-region AWS infrastructure — region decommissions, RDS snapshot/backup strategies, cross-account S3 and IAM access.",
@@ -171,8 +172,9 @@ export const experiences = [
     company: "Tanla",
     role: "NOC Analyst",
     location: "Hyderabad, India",
-    period: "June 2021 - July 2022",
+    period: "August 2021 - July 2022",
     logo: "/assets/img/TANLA.NS_BIG.png",
+    initials: "T",
     website: "https://www.tanla.com/",
     highlights: [
       "Monitored critical communication infrastructure and responded to alerts using Zabbix, Nagios, and Grafana.",
@@ -188,7 +190,7 @@ export const education = [
     institution: "St. Peter's Engineering College",
     location: "Telangana, India",
     degree: "Bachelor of Technology",
-    period: "2018 - 2022",
+    period: "2016 - 2020",
     score: "CGPA 8.0 / 10",
   },
 ];
@@ -472,25 +474,11 @@ export const quizQuestions = [
 
 export const projects = [
   {
-    title: "Terraform AWS Infrastructure",
-    description: "Modular Terraform code for provisioning AWS infrastructure — launching a web server with networking and security configured as code.",
-    image: "/assets/img/terraform-svgrepo-com.svg",
-    tags: ["Terraform", "AWS", "IaC", "HCL"],
-    repoUrl: "https://github.com/AshokTippaluri/Terraform_project",
-  },
-  {
     title: "Jenkins Shared Pipeline Library",
-    description: "Reusable Groovy shared library for Jenkins pipelines — standardized build, test, and deploy stages consumed across teams' CI jobs.",
+    description: "Practice Groovy shared library for Jenkins — reusable pipeline steps, plus notes on how shared libraries are structured.",
     image: "/assets/img/jenkins-icon.svg",
     tags: ["Jenkins", "Groovy", "CI/CD"],
     repoUrl: "https://github.com/AshokTippaluri/ashok-shared-library",
-  },
-  {
-    title: "SRE Deep Dive",
-    description: "Hands-on notes and scripts from production SRE work — reliability patterns, incident handling, and operational runbooks.",
-    image: "/assets/img/shell-logo-1-300x300.jpg",
-    tags: ["SRE", "Shell", "Runbooks", "Reliability"],
-    repoUrl: "https://github.com/AshokTippaluri/sre-deepdrive",
   },
   {
     title: "Linux Deep Dive",

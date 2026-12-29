@@ -30,11 +30,17 @@ export default function Experience() {
               <Card className="flex-1 p-6 md:ml-16 lg:ml-0">
                 <div className="flex items-start gap-4">
                   <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-xl border border-black/5 bg-white p-2 shadow-card">
-                    <img
-                      src={job.logo}
-                      alt={`${job.company} logo`}
-                      className="h-full w-full object-contain"
-                    />
+                    {job.logo ? (
+                      <img
+                        src={job.logo}
+                        alt={`${job.company} logo`}
+                        className="h-full w-full object-contain"
+                      />
+                    ) : (
+                      <span className="font-serif text-xl font-bold text-cobalt" aria-hidden="true">
+                        {job.initials}
+                      </span>
+                    )}
                   </div>
                   <div>
                     <h3 className="font-serif text-xl font-bold text-ink-95">

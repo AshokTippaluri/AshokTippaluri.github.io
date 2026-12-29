@@ -37,7 +37,7 @@ export default function Contact() {
         <Card className="p-6 md:p-8">
           <h3 className="font-serif text-xl font-bold text-ink-95">Reach out directly</h3>
           <p className="mt-2 text-muted">
-            I'm open to full-time roles, consulting opportunities, and interesting conversations about SRE, DevOps, and cloud infrastructure.
+            I'm always happy to talk about SRE, DevOps, and cloud infrastructure.
           </p>
           <div className="mt-6 space-y-4">
             {contacts.map((contact) => (
