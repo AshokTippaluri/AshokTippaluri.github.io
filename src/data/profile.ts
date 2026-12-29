@@ -191,7 +191,7 @@ export const education = [
     location: "Telangana, India",
     degree: "Bachelor of Technology",
     period: "2016 - 2020",
-    score: "CGPA 8.0 / 10",
+    score: "CGPA 8.2 / 10",
   },
 ];
 
